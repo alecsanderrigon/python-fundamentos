@@ -10,4 +10,4 @@ nome = input("Digite seu nome: ")
 idade = input("Digite sua idade: ")
 altura = input("Digite sua altura: ")
 
-print("Olá,", nome + "! Você tem", idade, "anos."  + "e tem", altura, "altura.")
+print("Olá,", nome + "! Você tem", idade, "anos"  + "e tem", altura, "de altura.")
